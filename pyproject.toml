@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tracediff-oss"
+version = "1.0.0"
+description = "Offline agent trajectory and tool-call CI regression diff engine supporting OpenTelemetry GenAI spans, LCS sequence diff, retry-loop detection and allowlists (100% pure Python stdlib)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://caliperdev.site/playgrounds/tracediff_live_sandbox.html"
+DevTools = "https://caliperdev.site/devtools.html"
+Repository = "https://github.com/233333hi/tracediff-oss"
+
+[project.scripts]
+tracediff-oss = "tracediff_oss.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tracediff_oss*"]
